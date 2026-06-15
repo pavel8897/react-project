@@ -1,0 +1,21 @@
+.footer {
+    background: grey;
+    height: 90px;
+    display: flex;
+    align-items: center;    
+}
+
+.container {
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.footer h2 {
+    color: #fff;
+    font-size: 24px;
+}
