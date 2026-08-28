@@ -22,6 +22,10 @@ function Header() {
                     <NavLink to="/contacts">
                         Контакты
                     </NavLink>
+
+                    <NavLink to="/cart">
+                        Корзина
+                    </NavLink>
                 </nav>
             </div>
         </header>

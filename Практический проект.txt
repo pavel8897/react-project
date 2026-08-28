@@ -39,3 +39,8 @@ text
 React + TypeScript + Vite + React Router + Zustand + React Query + React Hook Form
 
 Начинай с React Router, потом добавь Zustand, потом React Query. Формы — когда дойдёшь до регистрации/корзины. Удачи 🚀
+
+
+
+
+А теперь давай разбираться с Zustand для коризны товаров.  Что это за зверь такой и как его правильно подключить? По полочкам для дебилов...
