@@ -26,6 +26,10 @@ function Header() {
                     <NavLink to="/cart">
                         Корзина
                     </NavLink>
+
+                     <NavLink to="/checkout">
+                        Форма
+                    </NavLink>
                 </nav>
             </div>
         </header>
